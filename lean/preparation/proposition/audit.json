@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "A singleton passes. An elbow of three cells passes. A square of four cells fails.",
+      "clause": "geometry",
+      "conclusion": "The filter keeps exactly the tree-like convex instances.",
+      "definitions": "The two successor conditions enforce interval sections. The last condition excludes the northeast corner of any filled block.",
+      "dependencies": "In a row convex shape a cycle encloses a unit grid face with its corner cells present, by filling the two adjacent row sections.",
+      "hypotheses": "The connected shapes come from edge growth. Every intervening site along an occupied row or column is forced by repeated successor steps.",
+      "nonvacuity": "A bar of each positive length is permitted. A filled two by two square fails the last filter.",
+      "quantifiers": "Every natural step count has a quotient and one of four remainders. The formula is required on all four progressions.",
+      "scope_and_credit": "The referenced sequence attributes the conjecture to Zabolotskii in May 2025. The role identifies the original conjecture and the claim is confined to that named family.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At order two the two oriented dominoes have one full orbit.",
+      "clause": "symmetry",
+      "conclusion": "Only one representative is counted for each free shape.",
+      "definitions": "The full orbit uses four quarter turns with an optional reflection and translation normalization.",
+      "dependencies": "All the filter conditions are invariant under exchanging the axes or reversing one axis.",
+      "hypotheses": "The connected shapes come from edge growth. Every intervening site along an occupied row or column is forced by repeated successor steps.",
+      "nonvacuity": "A bar of each positive length is permitted. A filled two by two square fails the last filter.",
+      "quantifiers": "Every natural step count has a quotient and one of four remainders. The formula is required on all four progressions.",
+      "scope_and_credit": "The referenced sequence attributes the conjecture to Zabolotskii in May 2025. The role identifies the original conjecture and the claim is confined to that named family.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At step zero the count and correction are both one and the sum is two.",
+      "clause": "formula",
+      "conclusion": "Adding the correction before comparison avoids truncated subtraction on natural numbers.",
+      "definitions": "The four cubic polynomials are evaluated on the quotient by four using the remainder as selector.",
+      "dependencies": "The second exponent is the floor of half the step count. Multiplication by the degree eight denominator verifies the coefficient shift.",
+      "hypotheses": "The connected shapes come from edge growth. Every intervening site along an occupied row or column is forced by repeated successor steps.",
+      "nonvacuity": "A bar of each positive length is permitted. A filled two by two square fails the last filter.",
+      "quantifiers": "Every natural step count has a quotient and one of four remainders. The formula is required on all four progressions.",
+      "scope_and_credit": "The referenced sequence attributes the conjecture to Zabolotskii in May 2025. The role identifies the original conjecture and the claim is confined to that named family.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "eaa0f9e75a0a876abfd4646876fef242a13b17e50a84e38ca5f929c235453fea",
+  "repository": "lean4human/L4H-20261217-062448-BBAB-FreeConvexPolyominoesWithoutTwoByTwoBlocks",
+  "reviewer_operation": "site-review-R6SmW4keQ0A3P3-x1rk_uxQPnTFjkl5pX3leVVNFsRM",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The target counts precisely the free row and column convex shapes without a full two by two subblock. It compares the resulting count at every positive order to the exact residue formula of the referenced OEIS conjecture.",
+  "source_digest": "0b54fd0e8e1e7828c537f41687e6b4b27fc5bd858919dd1e54e59b8db6946b27",
+  "target_id": "proposition"
+}
