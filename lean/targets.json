@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "61ff7f7f1881f75048c09eb4d491b937726f8ac2bc0654117230b411adb47edb",
-      "source": {
-        "revision": "5b800b7a67baeb462292e80b2ae5918f4dae29ec",
-        "path": "README.md",
-        "sha256": "0b54fd0e8e1e7828c537f41687e6b4b27fc5bd858919dd1e54e59b8db6946b27",
-        "authors": [
-          "Andrei Zabolotskii"
-        ],
-        "locator": "Problem 37, Related Open Problems, restricted shapes in A204804",
-        "prior_credit": "TOPP points to OEIS A204804. The formula is the residue-class version of Andrei Zabolotskii’s conjecture there."
-      },
       "reading": {
         "en": {
           "statement": "Prove for every integer $k\\ge0$ that $a_{k+1}+P_k=2^k+2^{\\lfloor k/2\\rfloor}$.",
@@ -35,7 +23,43 @@
           "title": "不含四格实心方块的自由凸多格骨牌",
           "value": "四个多项式修正项给出全部正整数阶的计数。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The singleton contributes one at k equal to zero. A straight bar always qualifies. A square of four cells fails.",
+        "correspondence": {
+          "conclusion": "Prove for every integer $k\\ge0$ that $a_{k+1}+P_k=2^k+2^{\\lfloor k/2\\rfloor}$.",
+          "correspondence": "The coefficient of degree k in (1+x^5+x^6) divided by (1-x)^4(1+x)^2(1+x^2) is P_k. This follows by multiplying the four residue series by the denominator. With n=k+1 the second exponent is the floor of k divided by two.",
+          "definitions": "Grow by one edge at a time, subtract coordinate minima and take all normalized quarter turns and reflected turns. Each interval test requires the next cell toward every later occupied cell. Iterating fills the whole interval. The last test excludes four occupied corners of a unit grid square of cell indices.",
+          "hypotheses": "Count $n=k+1$ edge-connected unit squares up to translation, rotation and reflection. Require every occupied row and column to be an interval and forbid a full $2\\times2$ block. Write $a_n$ for the count. Write $k=4q+r$ with $0\\le r<4$ and put $P_k=4q^3+(q^2+4q+1,4q^2+5q+2,7q^2+8q+4,10q^2+12q+6)_r$, numbering the four entries from zero.",
+          "reviewer": "site-review-R6SmW4keQ0A3P3-x1rk_uxQPnTFjkl5pX3leVVNFsRM",
+          "scope": "The goal uses exactly the restricted example named in TOPP. It does not assert the same expression for other restrictions. One route is to count shapes using the incidence path of rows and columns containing at least two cells, identifying a path with its reversal.",
+          "source_statement": "Prove for every integer $k\\ge0$ that $a_{k+1}+P_k=2^k+2^{\\lfloor k/2\\rfloor}$."
+        },
+        "dependencies": "Finite square-lattice sets and images, natural powers, quotient and remainder.",
+        "domains": "Nonempty finite connected square cell sets with the two restrictions in A204804.",
+        "evidence": {
+          "audit_sha256": "c7f651f46f76180279bfb2119008269cfd2f070ddcd098ac7a9bb28e02a9a6cd",
+          "owner_pull_request": 1,
+          "proposal_sha256": "eaa0f9e75a0a876abfd4646876fef242a13b17e50a84e38ca5f929c235453fea"
+        },
+        "nonvacuity": "Every positive order has a bar.",
+        "preparer": "site-publication-5b800b7a67baeb462292e80b2ae5918f4dae29ec",
+        "reviewer": "site-review-R6SmW4keQ0A3P3-x1rk_uxQPnTFjkl5pX3leVVNFsRM",
+        "source_sha256": "0b54fd0e8e1e7828c537f41687e6b4b27fc5bd858919dd1e54e59b8db6946b27",
+        "target_digest": "61ff7f7f1881f75048c09eb4d491b937726f8ac2bc0654117230b411adb47edb"
+      },
+      "source": {
+        "authors": [
+          "Andrei Zabolotskii"
+        ],
+        "locator": "Problem 37, Related Open Problems, restricted shapes in A204804",
+        "path": "README.md",
+        "prior_credit": "TOPP points to OEIS A204804. The formula is the residue-class version of Andrei Zabolotskii’s conjecture there.",
+        "revision": "5b800b7a67baeb462292e80b2ae5918f4dae29ec",
+        "sha256": "0b54fd0e8e1e7828c537f41687e6b4b27fc5bd858919dd1e54e59b8db6946b27"
+      },
+      "state": "ready",
+      "target_digest": "61ff7f7f1881f75048c09eb4d491b937726f8ac2bc0654117230b411adb47edb"
     }
   }
 }
