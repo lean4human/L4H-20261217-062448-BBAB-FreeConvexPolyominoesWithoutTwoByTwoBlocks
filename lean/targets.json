@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-062448-BBAB-FreeConvexPolyominoesWithoutTwoByTwoBlocks",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "61ff7f7f1881f75048c09eb4d491b937726f8ac2bc0654117230b411adb47edb",
+      "source": {
+        "revision": "5b800b7a67baeb462292e80b2ae5918f4dae29ec",
+        "path": "README.md",
+        "sha256": "0b54fd0e8e1e7828c537f41687e6b4b27fc5bd858919dd1e54e59b8db6946b27",
+        "authors": [
+          "Andrei Zabolotskii"
+        ],
+        "locator": "Problem 37, Related Open Problems, restricted shapes in A204804",
+        "prior_credit": "TOPP points to OEIS A204804. The formula is the residue-class version of Andrei Zabolotskii’s conjecture there."
+      },
+      "reading": {
+        "en": {
+          "statement": "Prove for every integer $k\\ge0$ that $a_{k+1}+P_k=2^k+2^{\\lfloor k/2\\rfloor}$.",
+          "title": "Free convex polyominoes with no square of four cells",
+          "value": "Four polynomial corrections give a count in every positive order."
+        },
+        "zh": {
+          "statement": "证明每个整数 $k\\ge0$ 都满足 $a_{k+1}+P_k=2^k+2^{\\lfloor k/2\\rfloor}$。",
+          "title": "不含四格实心方块的自由凸多格骨牌",
+          "value": "四个多项式修正项给出全部正整数阶的计数。"
+        }
+      }
+    }
+  }
 }
